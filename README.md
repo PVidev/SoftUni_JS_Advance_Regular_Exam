@@ -1,2 +1,2 @@
-# SoftUni_JS_Advance_Regular_Exam
-SoftUni - JS Advance Regular Exam
+# SoftUni - JS Advance Regular Exam
+3 projects
